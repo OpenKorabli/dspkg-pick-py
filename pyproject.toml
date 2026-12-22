@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dspkg-pick"
+version = "0.1.0"
+description = "Extract individual Mir Korabley and World of Warships resources over HTTP Range"
+requires-python = ">=3.10"
+readme = "README.md"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+dependencies = ["gamecenter-dl>=0.1,<0.2", "py7zr==1.1.4", "mmh3>=5", "pyooz>=0.0.8"]
+
+[project.urls]
+Repository = "https://github.com/OpenKorabli/dspkg-pick-py"
+
+[project.scripts]
+dspkg-pick = "dspkg_pick.__main__:main"
+
+[tool.setuptools]
+packages = ["dspkg_pick"]
